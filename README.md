@@ -1,1 +1,1 @@
-# E-commerce-orders-analysis
+E-Commerce Orders Analysis is a data analysis project that focuses on understanding and evaluating online shopping transactions. It involves analysing order details, customer purchasing behaviour, product sales, revenue generation, and delivery performance to understand how an e-commerce business operates.
